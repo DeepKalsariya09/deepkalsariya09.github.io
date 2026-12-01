@@ -1,20 +1,271 @@
 <!DOCTYPE html>
-<html lang="ru"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Учебная документация вымышленного платежного шлюза Alb Pay.">
-<title>Alb Pay - документация платёжного шлюза</title><link rel="stylesheet" href="style.css">
-</head><body>
-<header class="site-header"><a class="brand" href="index.html">Alb <strong>Pay</strong></a>
-<nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="docs/">Документация</a><a href="about/">О проекте</a><a href="blog/post1.html">Журнал</a></nav></header>
-<main>
-<section class="hero"><p class="eyebrow">Практика CDN · лабораторные 0 и 1 · вариант 12</p>
-<h1>Платёжный поток,<br>понятный с первого запроса.</h1>
-<p>Alb Pay - вымышленный платёжный шлюз для знакомства с созданием платежей, тестовыми сценариями и webhooks.</p>
-<a class="button" href="docs/">Открыть документацию →</a>
-<p class="notice">Учебная симуляция. Реальные платежи не выполняются.</p></section>
-<section class="cards">
-<a href="docs/quickstart.html"><b>01 / Быстрый старт</b><h2>Первый запрос</h2><p>Создайте тестовый платеж и разберите ответ API.</p></a>
-<a href="docs/test-cards.html"><b>02 / Песочница</b><h2>Тестовые сценарии</h2><p>Проверьте одобрение, отказ и дополнительное подтверждение.</p></a>
-<a href="docs/webhooks.html"><b>03 / События</b><h2>Webhooks</h2><p>Узнайте, как сервер магазина получает результат платежа.</p></a></section>
-<section class="cdn"><h2>Статические ресурсы готовы к CDN</h2><p>HTML, CSS, JSON и SVG размещены на GitHub Pages по разным путям для проверки кэширования.</p><img src="images/test.svg" alt="Поток тестового платежа от магазина через API к банку и webhook"></section>
-</main><footer>Учебная документация. Платежи не списываются.</footer></body></html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MickeyAndDonaldCollection - Play Three Disney Classics on Windows PC</title>
+<meta name="description" content="MickeyAndDonaldCollection is a Windows PC port of Castle of Illusion, QuackShot and World of Illusion. Enjoy a launcher, true widescreen up to 21:9, HUD re-anchoring, display options, cheats, level select, save states, rewind and a music player. Requires your own USA ROMs.">
+<meta name="keywords" content="MickeyAndDonaldCollection, Castle of Illusion PC, QuackShot PC, World of Illusion PC, Sega Genesis emulator port, widescreen platformer, Mickey Mouse game Windows, Donald Duck game Windows, save states, rewind, music player">
+<meta name="author" content="MickeyAndDonaldCollection">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2563eb">
+<link rel="canonical" href="https://github.com/DeepKalsariya09/MickeyAndDonaldCollection">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MickeyAndDonaldCollection">
+<meta property="og:title" content="MickeyAndDonaldCollection - Play Three Disney Classics on Windows PC">
+<meta property="og:description" content="A friendly Windows PC port of Castle of Illusion, QuackShot and World of Illusion with widescreen, cheats, save states, rewind and a music player.">
+<meta property="og:url" content="https://github.com/DeepKalsariya09/MickeyAndDonaldCollection">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MickeyAndDonaldCollection - Play Three Disney Classics on Windows PC">
+<meta name="twitter:description" content="Three Disney Mega Drive classics, now on Windows with widescreen, save states, rewind and a music player.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MickeyAndDonaldCollection",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "GameApplication",
+  "description": "Windows PC port of Castle of Illusion, QuackShot and World of Illusion with a launcher, true widescreen up to 21:9, HUD re-anchoring, display options, cheats, level select, save states, rewind and a music player.",
+  "url": "https://github.com/DeepKalsariya09/MickeyAndDonaldCollection",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: #f6f8fb;
+    color: #1f2933;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: #2563eb; }
+  a:hover { color: #1d4ed8; }
+  h1, h2, h3 { line-height: 1.25; color: #0f172a; }
+  h2 { font-size: 1.6rem; margin: 0 0 14px 0; }
+  h3 { font-size: 1.15rem; margin: 22px 0 8px 0; }
+  p { margin: 0 0 14px 0; }
+  ul, ol { margin: 0 0 14px 0; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  code {
+    background: #eef2f7;
+    border: 1px solid #dbe3ee;
+    border-radius: 6px;
+    padding: 2px 6px;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 0.92em;
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    h2 { font-size: 1.35rem; }
+    .wrap { padding: 0 16px 48px 16px; }
+    .card { padding: 20px 18px; }
+    .hero { padding: 40px 18px 34px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero" style="background: linear-gradient(135deg, #4b0f6e 0%, #2b6cb0 55%, #0f766e 100%); color: #ffffff; padding: 64px 24px 56px 24px; text-align: center;">
+  <div style="max-width: 880px; margin: 0 auto;">
+    <p style="display: inline-block; margin: 0 0 18px 0; padding: 6px 16px; border-radius: 999px; background: rgba(255,255,255,0.16); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700;">Windows PC Collection</p>
+    <h1 style="margin: 0 0 16px 0; font-size: 2.5rem; color: #ffffff; font-weight: 800;">🏰 MickeyAndDonaldCollection - Three Classic Disney Platformers on Windows</h1>
+    <p style="margin: 0 auto 28px auto; max-width: 620px; font-size: 1.08rem; color: rgba(255,255,255,0.92);">Castle of Illusion, QuackShot and World of Illusion, brought back to life on your Windows PC with a friendly launcher, true widescreen, cheats, save states, rewind and a music player.</p>
+    <a href="https://github.com/DeepKalsariya09/MickeyAndDonaldCollection" style="display: inline-block; padding: 17px 38px; border-radius: 999px; background: #ffffff; color: #4b0f6e; font-weight: 800; font-size: 1.05rem; text-decoration: none; box-shadow: 0 12px 28px rgba(0,0,0,0.28);">⬇️ Get the Collection Now</a>
+    <p style="margin: 18px 0 0 0; font-size: 0.85rem; color: rgba(255,255,255,0.78);">Free download · Windows 10 &amp; 11 · You supply your own USA ROMs</p>
+  </div>
+</header>
+
+<main class="wrap" style="max-width: 880px; margin: 0 auto; padding: 44px 24px 64px 24px;">
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2 style="margin-top: 0;">🎉 Welcome to the Collection</h2>
+    <p>Remember sitting far too close to the television, guiding a brave little mouse through a haunted castle? Or helping a hot-tempered duck blast his way across the world to rescue a stolen treasure? MickeyAndDonaldCollection brings those memories back to your desktop in one tidy package.</p>
+    <p>This project is a Windows PC port of three beloved Sega Mega Drive / Genesis classics: <strong>Castle of Illusion Starring Mickey Mouse</strong>, <strong>QuackShot Starring Donald Duck</strong> and <strong>World of Illusion Starring Mickey Mouse and Donald Duck</strong>. Instead of wrestling with old hardware or fussy settings, you open one launcher, pick a game, and play.</p>
+    <p>Everything has been tuned for modern screens. The picture stretches properly across wide monitors, the on-screen display stays exactly where it belongs, and a pile of quality-of-life extras — cheats, level select, save states, rewind and a music player — are baked right in.</p>
+    <p>You do not need to be a programmer, a tinkerer or an emulator expert to enjoy this. If you can download a file and double-click it, you can get started in a few minutes.</p>
+  </section>
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2>🚀 Getting Started</h2>
+    <p>Before anything else, there is one important detail to understand: this collection does not include the original game files. You need to supply your own legally owned USA ROMs of the three games. That is a simple, one-time step, and the launcher will point you to the right folder.</p>
+    <p>Here is the whole process from start to finish:</p>
+    <ol>
+      <li><strong>Visit the download page.</strong> Visit this link to download the application. The link is repeated in the download section below so you never lose it.</li>
+      <li><strong>Get the collection onto your PC.</strong> Save the download somewhere easy to find, like your Desktop or Downloads folder.</li>
+      <li><strong>Prepare your ROM files.</strong> Make sure you have the USA versions of Castle of Illusion, QuackShot and World of Illusion ready. Keep them in a folder you can browse to easily.</li>
+      <li><strong>Open the launcher.</strong> Start the collection with a double-click. A friendly window appears listing all three games.</li>
+      <li><strong>Point the launcher at your games.</strong> Use the browse option in the launcher to select the folder holding your ROM files. The launcher remembers your choice for next time.</li>
+      <li><strong>Pick a game and play.</strong> Select a title, press start, and enjoy. You can return to the launcher at any time to switch games or change settings.</li>
+    </ol>
+    <p>That is genuinely all there is to it. No command line, no configuration files to hand-edit, no arcane setup menus. If something does not look right on the first launch, the display options screen lets you fix it in seconds.</p>
+  </section>
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2>💾 Download &amp; Setup</h2>
+    <p>Everything you need lives in one place. Visit this link to download the application.</p>
+    <p style="text-align: center; margin: 28px 0;">
+      <a href="https://github.com/DeepKalsariya09/MickeyAndDonaldCollection" style="display: inline-block; padding: 17px 40px; border-radius: 999px; background: linear-gradient(135deg, #0f766e, #2563eb); color: #ffffff; font-weight: 800; font-size: 1.05rem; text-decoration: none; box-shadow: 0 10px 24px rgba(37,99,235,0.32);">⬇️ Download MickeyAndDonaldCollection</a>
+    </p>
+    <h3>Setting up for the first time</h3>
+    <ol>
+      <li>Open the link above in your browser.</li>
+      <li>Follow the page to the download for the collection and save it to your PC.</li>
+      <li>When the download finishes, locate the folder you saved it in.</li>
+      <li>Double-click to launch. Windows may show a blue "Windows protected your PC" notice for files downloaded from the internet — if so, click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+      <li>Choose where your three USA ROM files are stored when the launcher asks.</li>
+      <li>Select a game from the launcher and press start.</li>
+    </ol>
+    <h3>Keeping it tidy</h3>
+    <p>Create one folder called something like <code>Disney Collection</code> on your drive and keep the collection and your three ROM files together inside it. This makes the launcher easy to point at the right place and makes future updates painless. Avoid putting the folder inside a cloud-synced directory if you plan to use save states heavily, since sync tools can occasionally lock files while you play.</p>
+  </section>
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2>💻 System Requirements</h2>
+    <p>The collection is lightweight. Any reasonably modern Windows computer will run it comfortably.</p>
+    <h3>Minimum</h3>
+    <ul>
+      <li>Windows 10 (64-bit) or Windows 11</li>
+      <li>Dual-core processor at 2.0 GHz or better</li>
+      <li>4 GB of RAM</li>
+      <li>Graphics with DirectX 11 support</li>
+      <li>Around 500 MB of free disk space, plus room for your ROM files</li>
+      <li>A keyboard, or a gamepad for the classic feel</li>
+    </ul>
+    <h3>Recommended</h3>
+    <ul>
+      <li>Windows 11 (64-bit)</li>
+      <li>Quad-core processor</li>
+      <li>8 GB of RAM or more</li>
+      <li>A dedicated graphics card or modern integrated graphics</li>
+      <li>A 16:9 or 21:9 monitor to make the most of widescreen mode</li>
+      <li>An Xbox-style controller for the authentic couch experience</li>
+    </ul>
+  </section>
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2>✨ What You Get</h2>
+    <h3>A single friendly launcher</h3>
+    <p>All three games live behind one window. No shortcuts scattered across your desktop, no hunting for the right executable. Pick a title, adjust a setting, and go.</p>
+    <h3>True widescreen up to 21:9</h3>
+    <p>The original games were built for a narrow 4:3 television. Here, the view expands to fill widescreen displays properly, including ultra-wide 21:9 monitors, so you see more of the world instead of a stretched or letterboxed picture.</p>
+    <h3>HUD re-anchoring</h3>
+    <p>When the screen gets wider, on-screen counters and indicators can drift into awkward places. HUD re-anchoring keeps health bars, score counters, lives and item displays pinned neatly to the edges of your actual display, exactly where your eyes expect them.</p>
+    <h3>Display options</h3>
+    <p>Fullscreen or windowed, your choice of resolution, aspect ratio handling and visual filtering are all adjustable in a couple of clicks. If a setting feels wrong, change it live and see the result immediately.</p>
+    <h3>Cheats</h3>
+    <p>Stuck on a tricky boss or short on time? Toggle cheats from the launcher and give yourself a hand. Great for revisiting games you loved as a kid without the frustration of a full replay.</p>
+    <h3>Level select</h3>
+    <p>Jump straight to the stage you want to see again. Perfect for showing a favourite moment to a friend, practising a difficult section, or simply skipping ahead when life is short.</p>
+    <h3>Save states</h3>
+    <p>Save at any moment and reload that exact spot later. No more leaving the console switched on overnight because you could not reach a checkpoint.</p>
+    <h3>Rewind</h3>
+    <p>Made a costly mistake? Roll the action back a few seconds and try again. Rewind turns brutal old-school difficulty into something far more forgiving.</p>
+    <h3>Music player</h3>
+    <p>The soundtracks to these games are genuinely memorable. Open the built-in music player to listen to the tracks outside of gameplay, or simply enjoy them with the picture on pause.</p>
+  </section>
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2>🎮 Controls</h2>
+    <p>The default keyboard layout mirrors the original controller, so muscle memory still works. A gamepad is picked up automatically if one is connected.</p>
+    <ul>
+      <li><strong>Arrow keys</strong> — move left, right, up and down</li>
+      <li><strong>A</strong> — jump / primary action</li>
+      <li><strong>S</strong> — throw / secondary action</li>
+      <li><strong>Enter</strong> — start / pause</li>
+      <li><strong>Esc</strong> — open the in-game menu</li>
+      <li><strong>F5</strong> — quick save state</li>
+      <li><strong>F8</strong> — quick load state</li>
+      <li><strong>Backspace</strong> — hold to rewind</li>
+      <li><strong>F11</strong> — toggle fullscreen</li>
+    </ul>
+    <p>Every binding can be remapped from the options screen if something feels uncomfortable.</p>
+  </section>
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2>🧰 Troubleshooting</h2>
+    <h3>The launcher cannot find my games</h3>
+    <p>Open the launcher's settings and re-select the folder that holds your three USA ROM files. Make sure the files are uncompressed and sitting directly in that folder rather than nested inside a subfolder.</p>
+    <h3>The picture looks stretched or has black bars</h3>
+    <p>Head to display options and check the aspect ratio setting. Choose the option that matches your monitor, then toggle fullscreen off and on once to apply it cleanly.</p>
+    <h3>The game runs slowly or stutters</h3>
+    <p>Close other demanding programs, then try switching from fullscreen to windowed or lowering the resolution slightly. On laptops, plugging in the power adapter often helps performance more than expected.</p>
+    <h3>My controller is not responding</h3>
+    <p>Unplug and reconnect the controller, then restart the launcher. Make sure it is connected before you launch a game, since the collection looks for it at startup.</p>
+    <h3>Save states are not appearing</h3>
+    <p>Check that the folder you installed into is not read-only and is not being synced live by a cloud drive. Save states are written next to the collection's own files.</p>
+  </section>
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2>❓ Frequently Asked Questions</h2>
+    <h3>Do the games come included?</h3>
+    <p>No. This project provides the player and all the modern conveniences around it. You must supply your own USA ROMs of Castle of Illusion, QuackShot and World of Illusion.</p>
+    <h3>Is this free?</h3>
+    <p>Yes, the collection itself is free to download from the link in this page.</p>
+    <h3>Does it work on Mac or Linux?</h3>
+    <p>This release is built for Windows PCs. Other platforms are not part of this collection.</p>
+    <h3>Can I use save states and rewind together?</h3>
+    <p>Absolutely. Rewind is your safety net during play, and save states are for longer breaks. Many players use both constantly.</p>
+    <h3>Why USA ROMs specifically?</h3>
+    <p>The collection is tuned around the USA releases of all three games, so those are the versions that behave exactly as expected.</p>
+    <h3>Will my settings be remembered?</h3>
+    <p>Yes. Resolution, control bindings, your game folder and other display choices are stored so you only configure things once.</p>
+  </section>
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2>⚖️ A Note on Game Files</h2>
+    <p>This collection is a player, not a source of copyrighted game data. The three original titles belong to their respective rights holders, and no game ROMs are distributed with this project. To use the collection, you must own the original cartridges or another legitimate copy and prepare your own USA ROM files from them.</p>
+    <p>Do not download ROMs from random websites. Keep your files private, and treat them the same way you would treat any other personal media you have purchased. If you do not own the games, this collection will simply wait for you until you do.</p>
+  </section>
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2>📋 Quick Tips for a Smooth First Session</h2>
+    <ul>
+      <li>Set up a single folder for everything and keep your ROM files in it.</li>
+      <li>Launch the collection once before you play, so it can create its settings files.</li>
+      <li>Try a game for a minute, then open display options and dial in the picture for your own monitor.</li>
+      <li>Rebind controls if the defaults feel awkward, especially if you are on a laptop keyboard.</li>
+      <li>Use quick save before a boss fight. It costs nothing and saves a lot of frustration.</li>
+      <li>Try the music player at least once — these soundtracks deserve a proper listen.</li>
+    </ul>
+  </section>
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2>🗺️ What to Expect from Each Game</h2>
+    <h3>Castle of Illusion</h3>
+    <p>A gentle, beautifully drawn platformer. Mickey travels through themed worlds to rescue Minnie from the witch Mizrabel. The pace is relaxed, the music is charming, and the difficulty curve is kind — a great place to start if you have never played these games before.</p>
+    <h3>QuackShot</h3>
+    <p>Donald Duck goes treasure hunting with a plunger gun that sticks to walls and stuns enemies. Expect more puzzles, more exploration, and a slightly sharper challenge. The save states and rewind features shine here.</p>
+    <h3>World of Illusion</h3>
+    <p>The most flexible of the three. It supports two players at once, so you and a friend can team up as Mickey and Donald. The stages are large and full of secrets, and co-op makes a great evening activity.</p>
+  </section>
+
+  <section class="card" style="background: #ffffff; border: 1px solid #e6ebf2; border-radius: 16px; box-shadow: 0 6px 22px rgba(15,23,42,0.06); padding: 28px 30px; margin-bottom: 26px;">
+    <h2>📥 Where to Get It</h2>
+    <p>Visit this link to download the application. Bookmark the page so you can return for future updates without searching again.</p>
+    <p style="text-align: center; margin: 26px 0 8px 0;">
+      <a href="https://github.com/DeepKalsariya09/MickeyAndDonaldCollection" style="display: inline-block; padding: 17px 40px; border-radius: 999px; background: linear-gradient(135deg, #2b6cb0, #6b21a8); color: #ffffff; font-weight: 800; font-size: 1.05rem; text-decoration: none; box-shadow: 0 10px 24px rgba(43,108,176,0.32);">⬇️ Download MickeyAndDonaldCollection</a>
+    </p>
+    <p style="text-align: center; font-size: 0.9rem; color: #52606d; margin-bottom: 0;">Free to download. Windows PC. Bring your own USA ROMs.</p>
+  </section>
+
+</main>
+
+<footer style="background: #0f172a; color: #cbd5e1; text-align: center; padding: 34px 24px;">
+  <p style="margin: 0 0 8px 0; font-size: 0.95rem;">MickeyAndDonaldCollection — a Windows PC collection of three Mega Drive classics.</p>
+  <p style="margin: 0; font-size: 0.82rem; color: #94a3b8;">Castle of Illusion, QuackShot and World of Illusion remain the property of their respective rights holders. This project supplies the player only; you supply your own USA ROMs.</p>
+</footer>
+
+</body>
+</html>
